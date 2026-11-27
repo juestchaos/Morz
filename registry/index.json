@@ -131,8 +131,8 @@
       "description": "放大日历：农历与节日、彩色任务块与重叠分栏、拖拽改时间与时长、Day Planner 日视图、Tasks 语法读写。",
       "author": "PKMer",
       "repo": "juestchaos/morz-calendar-task",
-      "version": "0.3.0",
-      "tag": "v0.3.0",
+      "version": "0.3.1",
+      "tag": "v0.3.1",
       "trust": "community",
       "permissions": [
         "vault:read",
@@ -142,11 +142,11 @@
         "settings",
         "editor:insert"
       ],
-      "changelog": "首个版本：七种视图、农历与节日、彩色任务块与重叠分栏、拖拽改时间与时长、Day Planner 面板。",
+      "changelog": "0.3.1：视图高度自适应不再留白与出滚动条；月格溢出改为按格高显示并可用 +N 浮层展开，连点两下进日视图；农历与日期同行；创建栏改为浮层。",
       "homepage": "https://github.com/juestchaos/morz-calendar-task",
       "sha256": {
-        "manifest": "36f52b1b3726519032d48411ebd36fba71c63a3936a7b0171aa9946dc433657f",
-        "main": "83a3472db2d3bb60cbb124a996634da7b24d06499f5deff6017f44ed87ae1fda"
+        "manifest": "3e43adfa7bac57abd0456f5a93b0ac383532b8b64cd4629bb41464b466bae78a",
+        "main": "d35304b18cf4155ca686131c9cdcfb1090d242e11d89fb044eacf7fddb442bb9"
       }
     }
   ],
